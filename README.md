@@ -14,7 +14,7 @@ You do not need them at all to complete the project, they are just included for 
 
 `gen_random.py` will generate a random grid of alive/dead cells. 
 
-`vis.py` will use pygame to visualize your cellular automata!
+`viz.py` will use pygame to visualize your cellular automata!
 
 If you haven't installed pygame, you'll need to run: 
 ```
